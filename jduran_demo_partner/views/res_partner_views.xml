@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_partner_form_demo" model="ir.ui.view">
+        <field name="name">res.partner.form.demo</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='category_id']" position="after">
+                <!-- Cambia este string para probar la actualización -->
+                <field name="x_demo_texto" string="Prueba v1"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>
