@@ -7,7 +7,7 @@
         <field name="arch" type="xml">
             <xpath expr="//field[@name='category_id']" position="after">
                 <!-- Cambia este string para probar la actualización -->
-                <field name="x_demo_texto" string="Prueba v2"/>
+                <field name="x_demo_texto" string="Prueba v3"/>
             </xpath>
         </field>
     </record>
